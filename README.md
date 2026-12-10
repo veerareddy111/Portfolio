@@ -1,18 +1,11 @@
+
 # 👨‍💻 L. Veera Deekshith Reddy
 
-\<h3 align="center">
-&#x20; Aspiring Software Engineer | Python Developer | Java Programmer | AI Enthusiast
-\</h3>
+### Aspiring Software Engineer | Python Developer | Java Programmer | AI Enthusiast
 
-\<p align="center">
-&#x20; \<a href="[https://teal-sopapillas-421ba1.netlify.app/](https://teal-sopapillas-421ba1.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_LIVE_PORTFOLIO-Visit_My_Website-8B5CF6?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Visit_My_Website-8B5CF6?style=for-the-badge)" alt="Live Portfolio"/>
-&#x20; \</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-8B5CF6?style=for-the-badge)](https://teal-sopapillas-421ba1.netlify.app/)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Software+Engineer;Building+Ideas+Into+Digital+Experiences;Exploring+AI+and+Technology](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Software+Engineer;Building+Ideas+Into+Digital+Experiences;Exploring+AI+and+Technology)" alt="Typing SVG"/>
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&width=650&lines=Aspiring+Software+Engineer;Python+%7C+Java+%7C+C;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality)
 
 ---
 
@@ -20,7 +13,7 @@
 
 Hello! I'm **L. Veera Deekshith Reddy**, an aspiring Software Engineer passionate about programming, software development, problem-solving, and emerging technologies.
 
-I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects and learning.
+I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects.
 
 - 💻 Interested in Software Engineering and Application Development.
 - 🐍 Programming with Python, Java, and C.
@@ -35,19 +28,21 @@ I enjoy transforming ideas into practical applications and continuously improvin
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" alt="Programming Languages"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ### Web Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" alt="Web Technologies"/>
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Database & Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" alt="Tools"/> \</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### Areas of Interest
 
@@ -66,52 +61,34 @@ I enjoy transforming ideas into practical applications and continuously improvin
 
 A project focused on food recognition and nutritional analysis to help diabetic patients better understand food choices and nutritional information.
 
-**Key Focus:**
-
-- Food recognition.
-- Nutritional information analysis.
-- Technology-assisted food awareness.
-
 **Technologies:** Python | AI | Image Processing
 
 ### 🚌 2. Bus Management System
 
 A software project designed to organize and simplify bus management operations through structured information management.
 
-**Key Focus:**
-
-- Bus information management.
-- Organized data handling.
-- Simplifying management operations.
-
-**Technologies:** To be updated with actual implementation details.
+**Technologies:** Update according to actual implementation.
 
 ### 💡 3. Smart Home Automatic Light System
 
 An automation-oriented project designed to control lighting intelligently and improve convenience and energy efficiency.
 
-**Key Focus:**
-
-- Automatic lighting control.
-- Smart home automation.
-- Energy-conscious lighting.
-
-**Technologies:** To be updated with actual implementation details.
+**Technologies:** Update according to actual implementation.
 
 ---
 
 ## 🎓 Education
 
-| Qualification      | Institution                        | Academic Year |
-| ------------------ | ---------------------------------- | ------------- |
-| Class X            | Sri Saradha High School, Mydukur   | 2020–2021     |
-| Intermediate – MPC | Narayana Junior College, Renigunta | 2022–2023     |
+| Qualification | Institution | Year |
+|---|---|---|
+| Class X | Sri Saradha High School, Mydukur | 2020–2021 |
+| Intermediate – MPC | Narayana Junior College, Renigunta | 2022–2023 |
 
 ---
 
 ## 📜 Certifications
 
-- 🏆 Certificate of Participation – GenAI Workshop
+- 🏆 GenAI Workshop – Certificate of Participation
 - 🌐 Cisco – Introduction to Modern AI and Network Basics
 - 🤖 SAP – Generative AI Developer
 - 🖼️ MATLAB – Image Processing and Onramp
@@ -131,17 +108,25 @@ An automation-oriented project designed to control lighting intelligently and im
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=veerareddy111&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=veerareddy111\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=veerareddy111&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=veerareddy111\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veerareddy111&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=veerareddy111&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veerareddy111\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veerareddy111&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=veerareddy111&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/veerareddy111](https://github.com/veerareddy111)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/veera-deekshit-reddy-lomada-b673b02b2/](https://www.linkedin.com/in/veera-deekshit-reddy-lomada-b673b02b2/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:veeradeekshithreddy2005\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veerareddy111)
 
-\<p align="center">   📍 Chinthakunta, India   \<br/>   📧 veeradeekshithreddy2005\@gmail.com \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veera-deekshit-reddy-lomada-b673b02b2/)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:veeradeekshithreddy2005@gmail.com)
+
+📍 Chinthakunta, India
+
+📧 veeradeekshithreddy2005@gmail.com
 
 ---
 
@@ -149,18 +134,12 @@ An automation-oriented project designed to control lighting intelligently and im
 
 Explore my personal portfolio to discover my projects, technical skills, education, certifications, and development journey.
 
-\<p align="center">   \<a href="[https://teal-sopapillas-421ba1.netlify.app/](https://teal-sopapillas-421ba1.netlify.app/)">     \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8B5CF6?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8B5CF6?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Explore Portfolio"/>   \</a> \</p>
+### [🚀 VISIT MY LIVE PORTFOLIO](https://teal-sopapillas-421ba1.netlify.app/)
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Learning Every Day. Building Every Day. Growing Every Day. ✨\</b>
-\</p>
+### ✨ Learning Every Day. Building Every Day. Growing Every Day.
 
-\<p align="center">
-&#x20; Designed & Built by \<b>L. Veera Deekshith Reddy\</b>
-\</p>
+**Designed & Built by L. Veera Deekshith Reddy**
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+⭐ Thanks for visiting my GitHub profile!
